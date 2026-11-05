@@ -162,6 +162,12 @@
         "Allowoffline": false
     },
     {
+        "device_id": "88805980a20ce9ea",
+        "key": "88805980a20ce9ea#80",
+        "expirydate": "31-12-2099",
+        "Allowoffline": false
+    },
+{
         "device_id": "00108ed9b8696b6c",
         "key": "00108ed9b8696b6c#79",
         "expirydate": "31-12-2099",
