@@ -12,6 +12,24 @@
         "Allowoffline": false
     },
 {
+        "device_id": "c6c98365f998623c",
+        "key": "c6c98365f998623c#free",
+        "expirydate": "13-12-2026",
+        "Allowoffline": false
+    },
+{
+        "device_id": "51e3549857c98562",
+        "key": "51e3549857c98562#free",
+        "expirydate": "13-12-2026",
+        "Allowoffline": false
+    },
+{
+        "device_id": "178461fa8f7569bd",
+        "key": "178461fa8f7569bd#free",
+        "expirydate": "13-12-2026",
+        "Allowoffline": false
+    },
+{
         "device_id": "b9d05369faff5caa",
         "key": "b9d05369faff5caa#10#08/12/2026#1k#1",
         "expirydate": "18-12-2026",
