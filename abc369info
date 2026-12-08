@@ -5,100 +5,10 @@
         "expirydate": "31-12-2099",
         "Allowoffline": false
     },
-    {
-        "device_id": "e0593a1c9717d8bb",
-        "key": "e0593a1c9717d8bb#1",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "d6843a08cbd3d7bd",
-        "key": "d6843a08cbd3d7bd#2",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "6321d3774ccff4e0",
-        "key": "6321d3774ccff4e0#6",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "40e8116fbb84be9d",
-        "key": "40e8116fbb84be9d#7",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "51e3549857c98562",
-        "key": "51e3549857c98562##8",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "742ee56aae0eb092",
-        "key": "742ee56aae0eb092##9",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "178461fa8f7569bd",
-        "key": "178461fa8f7569bd##13",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "448aed2d68f84059",
-        "key": "448aed2d68f84059##15",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "3a9cb5917452e31b",
-        "key": "3a9cb5917452e31b#17",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "9e85125815770112",
-        "key": "9e85125815770112##18",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "de0d8af205172c71",
-        "key": "de0d8af205172c71##19",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "e616f97dc8e57244",
-        "key": "e616f97dc8e57244##21",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "0eb229c086e7c9bc",
-        "key": "0eb229c086e7c9bc##22",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "38d84b1109619288",
-        "key": "38d84b1109619288##26",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "c40c9bf3b0adebb7",
-        "key": "c40c9bf3b0adebb7#54",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "4da4562dd10781a6",
-        "key": "4da4562dd10781a6#57",
-        "expirydate": "31-12-2099",
+{
+        "device_id": "b9d05369faff5caa",
+        "key": "b9d05369faff5caa#10#08/12/2026#1k#1",
+        "expirydate": "18-12-2026",
         "Allowoffline": false
     },
     {
