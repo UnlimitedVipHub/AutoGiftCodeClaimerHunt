@@ -59,6 +59,12 @@
         "expirydate": "18-12-2026",
         "Allowoffline": false
     },
+{
+        "device_id": "bc5a9cc55a52aed7",
+        "key": "bc5a9cc55a52aed7#10#08/12/2026#1kp#5",
+        "expirydate": "19-12-2026",
+        "Allowoffline": false
+    },
     {
         "device_id": "show activation dialog",
         "key": "everyone",
