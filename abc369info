@@ -1,218 +1,218 @@
 [
-    {
-        "device_id": "b5174898a379b0d0",
-        "key": "b5174898a379b0d0",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "beda6ebf3cdb74ad",
-        "key": "beda6ebf3cdb74ad",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-{
-        "device_id": "742ee56aae0eb092",
-        "key": "742ee56aae0eb092#free",
-        "expirydate": "13-12-2026",
-        "Allowoffline": false
-    },
-{
-        "device_id": "c6c98365f998623c",
-        "key": "c6c98365f998623c#free",
-        "expirydate": "03-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "51e3549857c98562",
-        "key": "51e3549857c98562#free",
-        "expirydate": "13-12-2026",
-        "Allowoffline": false
-    },
-{
-        "device_id": "178461fa8f7569bd",
-        "key": "178461fa8f7569bd#free",
-        "expirydate": "10-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "b9d05369faff5caa",
-        "key": "b9d05369faff5caa#10#08/12/2026#1k#1",
-        "expirydate": "18-12-2026",
-        "Allowoffline": false
-    },
-{
-        "device_id": "448aed2d68f84059",
-        "key": "448aed2d68f84059#10#08/12/2026#1kp#2",
-        "expirydate": "08-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "d6843a08cbd3d7bd",
-        "key": "d6843a08cbd3d7bd#10#08/12/2026#1k#3",
-        "expirydate": "08-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "88805980a20ce9ea",
-        "key": "88805980a20ce9ea#10#08/12/2026#1kp#4",
-        "expirydate": "08-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "a019e28bc9ba9b40",
-        "key": "a019e28bc9ba9b40#10#08/12/2026#1k#4",
-        "expirydate": "08-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "bc5a9cc55a52aed7",
-        "key": "bc5a9cc55a52aed7#10#08/12/2026#1kp#5",
-        "expirydate": "19-12-2026",
-        "Allowoffline": false
-    },
-{
-        "device_id": "a43b4781d18c9b4e",
-        "key": "a43b4781d18c9b4e#10#09/12/2026#1kp#6",
-        "expirydate": "19-12-2026",
-        "Allowoffline": false
-    },
-{
-        "device_id": "6321d3774ccff4e0",
-        "key": "6321d3774ccff4e0#10#10/12/2026#1kp#7",
-        "expirydate": "11-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "a67791b6db265518",
-        "key": "a67791b6db265518#10#11/12/2026#1k#8",
-        "expirydate": "21-12-2026",
-        "Allowoffline": false
-    },
-{
-        "device_id": "8787750bb814b888",
-        "key": "8787750bb814b888#10#12/12/2026#1k#9",
-        "expirydate": "02-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "2dbfdf5af288811f",
-        "key": "2dbfdf5af288811f#10#12/12/2026#1k#10",
-        "expirydate": "02-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "851120b5d8a90c1a",
-        "key": "851120b5d8a90c1a#10#13/12/2026#1k#11",
-        "expirydate": "03-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "cc293a3c9f51f2ea",
-        "key": "cc293a3c9f51f2ea#10#17/12/2026#1k#12",
-        "expirydate": "07-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "fa971632c15657ad",
-        "key": "fa971632c15657ad#10#17/12/2026#1k#13",
-        "expirydate": "07-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "a895f9370b84f7d3",
-        "key": "a895f9370b84f7d3#10#17/12/2026#1k#14",
-        "expirydate": "10-01-2027",
-        "Allowoffline": false
-    },
-{
-        "device_id": "039b8b362668ab48",
-        "key": "039b8b362668ab48#10#28/12/2026#1k#15",
-        "expirydate": "28-12-2026",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "2750b98c767ceaf4",
-        "key": "2750b98c767ceaf4#10#20/12/2026#1kp#16",
-        "expirydate": "01-01-2027",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "7b6bab30bc8354b5",
-        "key": "7b6bab30bc8354b5#10#21/12/2026#1k#17",
-        "expirydate": "01-01-2027",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "e0593a1c9717d8bb",
-        "key": "e0593a1c9717d8bb#10#29/12/2026#1k#18",
-        "expirydate": "09-01-2027",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "show activation dialog",
-        "key": "none",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "AdminUrl",
-        "key": "https://t.me/HunterXSushil",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "Name",
-        "key": "🤩 @HunterXSushil 🤩",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "tg",
-        "key": "https://t.me/HunterLooteraOnTop",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "yt",
-        "key": "https://www.youtube.com/@SecretStation369",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "Show button",
-        "key": "everyone",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "Common Buttons",
-        "key": "everyone",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "AllowDevice",
-        "key": "everyone",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "Sayari",
-        "key": "Happy Raho Hamehsa 💔",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "Sayari2",
-        "key": "🎯 Success comes to those who never give up. Keep grinding!",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "Url",
-        "key": "91CLUB:https://rhp8891.com/#/login,55 CLUB:https://www.muagyt55.com/#/login,IN999:https://www.in999nn.com/#/login,LOTTERY7:https://www.lottery7ddd.com/#/login,JAICLUB:https://www.jaiclub25.com/#/login,JALWA:https://jgdream.com/#/login,OKWIN:https://8okwin1.com/#/login,51GAME:https://51game2.com/#/login,YAARWIN:https://4yaarwin.com/#/login,6CLUB:https://www.6clubj.com/#/login,BDG WIN:https://bdgwinuu.com/#/login,BDG GAME:https://bdg9.cc//#/login,RAJA GAME:https://www.raja8899.com/#/login,SHREEWIN:https://www.shreewin7.com/#/login,VEERGAME:https://www.veergame44.com/#/login,DM FIRST:https://dmfirst5.com/#/login,DM PLAY:https://www.dmplay20.com/#/login",
-        "expirydate": "31-12-2099",
-        "Allowoffline": false
-    }
+  {
+    "device_id": "b5174898a379b0d0",
+    "key": "b5174898a379b0d0",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "beda6ebf3cdb74ad",
+    "key": "beda6ebf3cdb74ad",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "742ee56aae0eb092",
+    "key": "742ee56aae0eb092#free",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "c6c98365f998623c",
+    "key": "c6c98365f998623c#free",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "51e3549857c98562",
+    "key": "51e3549857c98562#free",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "178461fa8f7569bd",
+    "key": "178461fa8f7569bd#free",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "b9d05369faff5caa",
+    "key": "b9d05369faff5caa#10#08/12/2026#1k#1",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "448aed2d68f84059",
+    "key": "448aed2d68f84059#10#08/12/2026#1kp#2",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "d6843a08cbd3d7bd",
+    "key": "d6843a08cbd3d7bd#10#08/12/2026#1k#3",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "88805980a20ce9ea",
+    "key": "88805980a20ce9ea#10#08/12/2026#1kp#4",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "a019e28bc9ba9b40",
+    "key": "a019e28bc9ba9b40#10#08/12/2026#1k#4",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "bc5a9cc55a52aed7",
+    "key": "bc5a9cc55a52aed7#10#08/12/2026#1kp#5",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "a43b4781d18c9b4e",
+    "key": "a43b4781d18c9b4e#10#09/12/2026#1kp#6",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "6321d3774ccff4e0",
+    "key": "6321d3774ccff4e0#10#10/12/2026#1kp#7",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "a67791b6db265518",
+    "key": "a67791b6db265518#10#11/12/2026#1k#8",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "8787750bb814b888",
+    "key": "8787750bb814b888#10#12/12/2026#1k#9",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "2dbfdf5af288811f",
+    "key": "2dbfdf5af288811f#10#12/12/2026#1k#10",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "851120b5d8a90c1a",
+    "key": "851120b5d8a90c1a#10#13/12/2026#1k#11",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "cc293a3c9f51f2ea",
+    "key": "cc293a3c9f51f2ea#10#17/12/2026#1k#12",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "fa971632c15657ad",
+    "key": "fa971632c15657ad#10#17/12/2026#1k#13",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "a895f9370b84f7d3",
+    "key": "a895f9370b84f7d3#10#17/12/2026#1k#14",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "039b8b362668ab48",
+    "key": "039b8b362668ab48#10#28/12/2026#1k#15",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "2750b98c767ceaf4",
+    "key": "2750b98c767ceaf4#10#20/12/2026#1kp#16",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "7b6bab30bc8354b5",
+    "key": "7b6bab30bc8354b5#10#21/12/2026#1k#17",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "e0593a1c9717d8bb",
+    "key": "e0593a1c9717d8bb#10#29/12/2026#1k#18",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "show activation dialog",
+    "key": "none",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "AdminUrl",
+    "key": "https://t.me/HunterXSushil",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "Name",
+    "key": "🤩 @HunterXSushil 🤩",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "tg",
+    "key": "https://t.me/HunterLooteraOnTop",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "yt",
+    "key": "https://www.youtube.com/@SecretStation369",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "Show button",
+    "key": "everyone",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "Common Buttons",
+    "key": "everyone",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "AllowDevice",
+    "key": "everyone",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "Sayari",
+    "key": "Happy Raho Hamehsa 💔",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "Sayari2",
+    "key": "🎯 Success comes to those who never give up. Keep grinding!",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  },
+  {
+    "device_id": "Url",
+    "key": "91CLUB:https://rhp8891.com/#/login,55 CLUB:https://www.muagyt55.com/#/login,IN999:https://www.in999nn.com/#/login,LOTTERY7:https://www.lottery7ddd.com/#/login,JAICLUB:https://www.jaiclub25.com/#/login,JALWA:https://jgdream.com/#/login,OKWIN:https://8okwin1.com/#/login,51GAME:https://51game2.com/#/login,YAARWIN:https://4yaarwin.com/#/login,6CLUB:https://www.6clubj.com/#/login,BDG WIN:https://bdgwinuu.com/#/login,BDG GAME:https://bdg9.cc//#/login,RAJA GAME:https://www.raja8899.com/#/login,SHREEWIN:https://www.shreewin7.com/#/login,VEERGAME:https://www.veergame44.com/#/login,DM FIRST:https://dmfirst5.com/#/login,DM PLAY:https://www.dmplay20.com/#/login",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
+  }
 ]
